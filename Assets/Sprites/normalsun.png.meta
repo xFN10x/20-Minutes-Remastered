@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: e64359252705ccc499f525cbb7ce3760
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 549033827576938191
+    second: normalsun_0
+  - first:
+      213: -4579572972621482952
+    second: normalsun_1
+  - first:
+      213: -8342395436490716057
+    second: normalsun_2
+  - first:
+      213: 2463599309266052029
+    second: normalsun_3
+  - first:
+      213: 3727177489191857139
+    second: normalsun_4
+  - first:
+      213: -1065940609614232584
+    second: normalsun_5
+  - first:
+      213: 3123295752332004063
+    second: normalsun_6
+  - first:
+      213: -1262414519314998085
+    second: normalsun_7
+  - first:
+      213: 1569454156585523019
+    second: normalsun_8
+  - first:
+      213: -3415906007219367240
+    second: normalsun_9
+  - first:
+      213: -1288656681937088182
+    second: normalsun_10
+  - first:
+      213: 7797328689891052141
+    second: normalsun_11
+  - first:
+      213: -3305696436721296913
+    second: normalsun_12
+  - first:
+      213: 3506322357901671679
+    second: normalsun_13
+  - first:
+      213: -9032710823244039106
+    second: normalsun_14
+  - first:
+      213: -7389883233814942288
+    second: normalsun_15
+  - first:
+      213: -1269115367292884908
+    second: normalsun_16
+  - first:
+      213: -3687506328717710637
+    second: normalsun_17
+  - first:
+      213: 2338069771569558828
+    second: normalsun_18
+  - first:
+      213: 8014892893252396718
+    second: normalsun_19
+  - first:
+      213: -656846515041397938
+    second: normalsun_20
+  - first:
+      213: 6987024680889533268
+    second: normalsun_21
+  - first:
+      213: -1254441058753376986
+    second: normalsun_22
+  - first:
+      213: 7404689802276946664
+    second: normalsun_23
+  - first:
+      213: -5507011294058148765
+    second: normalsun_24
+  - first:
+      213: 232908683443214532
+    second: normalsun_25
+  - first:
+      213: -1687939119586148204
+    second: normalsun_26
+  - first:
+      213: 1681227135032416639
+    second: normalsun_27
+  - first:
+      213: 5063186159780103661
+    second: normalsun_28
+  - first:
+      213: 3865630858363616532
+    second: normalsun_29
+  - first:
+      213: -3701580544085875631
+    second: normalsun_30
+  - first:
+      213: 5593486272658335771
+    second: normalsun_31
+  - first:
+      213: -3335077381956337178
+    second: normalsun_32
+  - first:
+      213: 2512400727036322545
+    second: normalsun_33
+  - first:
+      213: -3904380381752832444
+    second: normalsun_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: normalsun_0
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 582
+        width: 186
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce75667b5f8e9700800000000000000
+      internalID: 549033827576938191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_1
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 721
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834baef15a61270c0800000000000000
+      internalID: -4579572972621482952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_2
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 628
+        width: 44
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c8128ec8bd93c80800000000000000
+      internalID: -8342395436490716057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_3
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 366
+        width: 183
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db363b1e486703220800000000000000
+      internalID: 2463599309266052029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_4
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 599
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbec12dd2899b330800000000000000
+      internalID: 3727177489191857139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_5
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 531
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3c744c9a40531f0800000000000000
+      internalID: -1065940609614232584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_6
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 442
+        width: 19
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda4c3650fc285b20800000000000000
+      internalID: 3123295752332004063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_7
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 469
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc1fe8eea00b7ee0800000000000000
+      internalID: -1262414519314998085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_8
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 446
+        width: 77
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b475a867d32d7c510800000000000000
+      internalID: 1569454156585523019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_9
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 426
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2119da5934890d0800000000000000
+      internalID: -3415906007219367240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_10
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 335
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41d4bb4395cd1ee0800000000000000
+      internalID: -1288656681937088182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_11
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 328
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a0be5a12da53c60800000000000000
+      internalID: 7797328689891052141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 259
+        width: 64
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9d3f9ea9ecf12d0800000000000000
+      internalID: -3305696436721296913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_13
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 329
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc3db27b95f8a030800000000000000
+      internalID: 3506322357901671679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_14
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 332
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c76b51d5d55a280800000000000000
+      internalID: -9032710823244039106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_15
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 336
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd68d42a5cd17990800000000000000
+      internalID: -7389883233814942288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_16
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 327
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458a4892c42336ee0800000000000000
+      internalID: -1269115367292884908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_17
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 325
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daa6c1088853dcc0800000000000000
+      internalID: -3687506328717710637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_18
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 322
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c257b72d11e727020800000000000000
+      internalID: 2338069771569558828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_19
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 272
+        width: 86
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6ac172f9e9a3f60800000000000000
+      internalID: 8014892893252396718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_20
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 309
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43110f139962e6f0800000000000000
+      internalID: -656846515041397938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_21
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 256
+        width: 87
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453ce4dade5e6f060800000000000000
+      internalID: 6987024680889533268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_22
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 116
+        width: 96
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d075dd084579ee0800000000000000
+      internalID: -1254441058753376986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_23
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 200
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2cca8b42eb2c660800000000000000
+      internalID: 7404689802276946664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_24
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 137
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c899bc76a2393b0800000000000000
+      internalID: -5507011294058148765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_25
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 148
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c89cbda6357b3300800000000000000
+      internalID: 232908683443214532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_26
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 119
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4900596505c3398e0800000000000000
+      internalID: -1687939119586148204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_27
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 133
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79da5afb2be45710800000000000000
+      internalID: 1681227135032416639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_28
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 130
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de50e558cfc044640800000000000000
+      internalID: 5063186159780103661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_29
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 133
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d3d81e8ca75a530800000000000000
+      internalID: 3865630858363616532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_30
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 113
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154a3426b1851acc0800000000000000
+      internalID: -3701580544085875631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_31
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 105
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18e2d1212e00ad40800000000000000
+      internalID: 5593486272658335771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_32
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 84
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e18d068acc67b1d0800000000000000
+      internalID: -3335077381956337178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_33
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 91
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2ee646627ddd220800000000000000
+      internalID: 2512400727036322545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normalsun_34
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 82
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e4e95aabad0d9c0800000000000000
+      internalID: -3904380381752832444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      normalsun_0: 549033827576938191
+      normalsun_1: -4579572972621482952
+      normalsun_10: -1288656681937088182
+      normalsun_11: 7797328689891052141
+      normalsun_12: -3305696436721296913
+      normalsun_13: 3506322357901671679
+      normalsun_14: -9032710823244039106
+      normalsun_15: -7389883233814942288
+      normalsun_16: -1269115367292884908
+      normalsun_17: -3687506328717710637
+      normalsun_18: 2338069771569558828
+      normalsun_19: 8014892893252396718
+      normalsun_2: -8342395436490716057
+      normalsun_20: -656846515041397938
+      normalsun_21: 6987024680889533268
+      normalsun_22: -1254441058753376986
+      normalsun_23: 7404689802276946664
+      normalsun_24: -5507011294058148765
+      normalsun_25: 232908683443214532
+      normalsun_26: -1687939119586148204
+      normalsun_27: 1681227135032416639
+      normalsun_28: 5063186159780103661
+      normalsun_29: 3865630858363616532
+      normalsun_3: 2463599309266052029
+      normalsun_30: -3701580544085875631
+      normalsun_31: 5593486272658335771
+      normalsun_32: -3335077381956337178
+      normalsun_33: 2512400727036322545
+      normalsun_34: -3904380381752832444
+      normalsun_4: 3727177489191857139
+      normalsun_5: -1065940609614232584
+      normalsun_6: 3123295752332004063
+      normalsun_7: -1262414519314998085
+      normalsun_8: 1569454156585523019
+      normalsun_9: -3415906007219367240
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
